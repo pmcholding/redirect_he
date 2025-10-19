@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://healthy-charts-624882.framer.app/$1"
+    }
+  ]
+}
